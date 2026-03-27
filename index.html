@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Saini | Senior Full-Stack Developer — Laravel · React · Shopify</title>
+    <meta name="description"
+        content="Ajay Saini — Full-Stack Web Developer specializing in Laravel, React.js, PHP, Shopify & WordPress. Building scalable, high-performance digital products from Jaipur, India.">
+    <meta name="keywords"
+        content="Ajay Saini, Full-Stack Developer, Laravel Developer, React Developer, PHP, Shopify Expert, Portfolio, Jaipur">
+    <meta property="og:title" content="Ajay Saini | Full-Stack Web Developer">
+    <meta property="og:description"
+        content="Building scalable web applications with Laravel, React.js, PHP and Shopify.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-logo">AS<span>.</span></span>
+            <div class="loader-bar">
+                <div class="loader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AS<span>.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ==================== HERO ==================== -->
+        <section class="hero" id="home">
+            <div class="hero-bg-grid"></div>
+            <div class="hero-content">
+                <div class="badge-container">
+                    <span class="badge"><span class="badge-dot"></span> Available for new projects</span>
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Ajay Saini</span>
+                </h1>
+                <div class="hero-roles">
+                    <span class="role-text" id="roleText">Full-Stack Web Developer</span>
+                    <span class="role-cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    I architect and ship <strong>production-grade web applications</strong> using Laravel, PHP, React.js
+                    &amp; Shopify — turning complex requirements into clean, scalable digital products that businesses
+                    rely on.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+                        <i data-lucide="folder-open"></i> View My Work
+                    </a>
+                    <a href="#contact" class="btn btn-secondary" id="hero-contact">
+                        <i data-lucide="send"></i> Hire Me
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/ajaysaini253" target="_blank" title="GitHub" id="hero-github">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                            <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/ajaysaini253" target="_blank" title="LinkedIn" id="hero-linkedin">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect width="4" height="12" x="2" y="9" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+                    <a href="https://wa.me/918442030903" target="_blank" title="WhatsApp" id="hero-whatsapp">
+                        <i data-lucide="message-square"></i>
+                    </a>
+                    <a href="mailto:ajaysaini2472000@gmail.com" title="Email" id="hero-email"><i
+                            data-lucide="mail"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-code-block glass">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-filename">developer.php</span>
+                    </div>
+                    <pre class="code-body"><code><span class="kw">class</span> <span class="var">AjaySaini</span> {
+
+  <span class="kw">public</span> <span class="key">$stack</span> = [
+    <span class="str">'Laravel'</span>, <span class="str">'React.js'</span>,
+    <span class="str">'PHP'</span>, <span class="str">'Shopify'</span>,
+    <span class="str">'Node.js'</span>, <span class="str">'MySQL'</span>
+  ];
+
+  <span class="kw">public function</span> <span class="var">deliver</span>() {
+    <span class="kw">return</span> <span class="str">"Scalable Products"</span>;
+  }
+
+  <span class="kw">public</span> <span class="key">$status</span> = <span class="str">"Open to work ✅"</span>;
+}</code></pre>
+                </div>
+                <div class="shape-blob"></div>
+                <div class="shape-blob-2"></div>
+            </div>
+        </section>
+
+        <!-- ==================== METRICS BAR ==================== -->
+        <div class="metrics-bar" id="metrics">
+            <div class="metrics-container">
+                <div class="metric-item" id="metric-projects">
+                    <span class="metric-num" data-target="15">0</span><span class="metric-suffix">+</span>
+                    <span class="metric-label">Projects Delivered</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item" id="metric-clients">
+                    <span class="metric-num" data-target="10">0</span><span class="metric-suffix">+</span>
+                    <span class="metric-label">Happy Clients</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item" id="metric-experience">
+                    <span class="metric-num" data-target="2">0</span><span class="metric-suffix">+</span>
+                    <span class="metric-label">Years Experience</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item" id="metric-leetcode">
+                    <span class="metric-num" data-target="200">0</span><span class="metric-suffix">+</span>
+                    <span class="metric-label">LeetCode Problems</span>
+                </div>
+                <div class="metric-divider"></div>
+                <div class="metric-item" id="metric-uptime">
+                    <span class="metric-num" data-target="99">0</span><span class="metric-suffix">%</span>
+                    <span class="metric-label">On-Time Delivery</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== ABOUT ==================== -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">About Me</span>
+                    <h2 class="section-title">Building the Web, <span class="gradient-text">One Commit at a Time</span>
+                    </h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I'm a <strong>Full-Stack Web Developer</strong> based in Jaipur, India, with a strong track
+                            record of shipping production-grade applications using <strong>Laravel, PHP, React.js,
+                                Shopify and WordPress</strong>. I care about clean architecture, developer experience,
+                            and products that actually perform in the real world.
+                        </p>
+                        <p>
+                            Currently at <strong>OnePixel Soft Pvt. Ltd.</strong>, I build and maintain complex client
+                            projects end-to-end — from REST API design and database schema optimization to responsive
+                            frontends and third-party integrations. I've delivered e-commerce platforms, real-time chat
+                            systems, AI-powered tools, and custom CMS installations.
+                        </p>
+                        <p>
+                            I'm a <strong>Smart India Hackathon 2023 Finalist</strong> and a consistent competitive
+                            programmer (200+ LeetCode problems). I believe great software is born not just from
+                            technical skill, but from deeply understanding the user's problem.
+                        </p>
+                        <div class="about-cta-row">
+                            <a href="#contact" class="btn btn-primary" id="about-hire-btn"><i
+                                    data-lucide="briefcase"></i> Hire Me</a>
+                            <a href="https://linkedin.com/in/ajaysaini253" target="_blank" class="btn btn-secondary"
+                                id="about-linkedin-btn"><i data-lucide="linkedin"></i> View LinkedIn</a>
+                        </div>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-card glass" id="about-location">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <strong>Location</strong>
+                                <span>Jaipur, Rajasthan, India</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card glass" id="about-role">
+                            <i data-lucide="briefcase"></i>
+                            <div>
+                                <strong>Current Role</strong>
+                                <span>Full-Stack Developer @ OnePixel Soft</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card glass" id="about-edu">
+                            <i data-lucide="graduation-cap"></i>
+                            <div>
+                                <strong>Education</strong>
+                                <span>B.Tech CSE — BTU | UCET (8.0 CGPA)</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card glass" id="about-langs">
+                            <i data-lucide="code-2"></i>
+                            <div>
+                                <strong>Languages</strong>
+                                <span>PHP, JavaScript, Java, C++, Python</span>
+                            </div>
+                        </div>
+                        <div class="highlight-card glass" id="about-avail">
+                            <i data-lucide="zap"></i>
+                            <div>
+                                <strong>Availability</strong>
+                                <span style="color: #22c55e; font-weight:600;">Open to Freelance &amp; Full-Time</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SERVICES ==================== -->
+        <section class="section section-alt" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">What I Do</span>
+                    <h2 class="section-title">My <span class="gradient-text">Core Services</span></h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass" id="service-frontend">
+                        <div class="service-icon"><i data-lucide="layout-dashboard"></i></div>
+                        <h3>Frontend Development</h3>
+                        <p>Pixel-perfect, responsive UIs using React.js, modern CSS, and GSAP animations. I build
+                            interfaces that users love to interact with.</p>
+                        <div class="service-tags"><span>React.js</span><span>JavaScript</span><span>Tailwind</span>
+                        </div>
+                    </div>
+                    <div class="service-card glass" id="service-backend">
+                        <div class="service-icon"><i data-lucide="server"></i></div>
+                        <h3>Backend & API Development</h3>
+                        <p>Scalable REST API architecture with Laravel &amp; PHP. Real-time features via Socket.io.
+                            Secure, tested, documented — built to grow.</p>
+                        <div class="service-tags"><span>Laravel</span><span>PHP</span><span>Node.js</span></div>
+                    </div>
+                    <div class="service-card glass" id="service-ecommerce">
+                        <div class="service-icon"><i data-lucide="shopping-bag"></i></div>
+                        <h3>E-Commerce Solutions</h3>
+                        <p>Custom Shopify themes &amp; apps, WooCommerce integrations, and bespoke e-commerce platforms
+                            with payment gateway setup.</p>
+                        <div class="service-tags"><span>Shopify</span><span>WordPress</span><span>WooCommerce</span>
+                        </div>
+                    </div>
+                    <div class="service-card glass" id="service-db">
+                        <div class="service-icon"><i data-lucide="database"></i></div>
+                        <h3>Database Architecture</h3>
+                        <p>Efficient schema design with MySQL &amp; MongoDB. Query optimization, indexing strategies,
+                            and high-performance data pipelines.</p>
+                        <div class="service-tags"><span>MySQL</span><span>MongoDB</span><span>Redis</span></div>
+                    </div>
+                    <div class="service-card glass" id="service-cms">
+                        <div class="service-icon"><i data-lucide="edit-3"></i></div>
+                        <h3>CMS &amp; WordPress</h3>
+                        <p>Custom plugin development, theme customization, and headless WordPress implementations
+                            delivering fast, manageable content sites.</p>
+                        <div class="service-tags"><span>WordPress</span><span>CodeIgniter</span><span>PHP</span></div>
+                    </div>
+                    <div class="service-card glass" id="service-ai">
+                        <div class="service-icon"><i data-lucide="bot"></i></div>
+                        <h3>AI &amp; Automation</h3>
+                        <p>NLP-powered chatbots, workflow automation, and ML model integration — reducing operational
+                            overhead and response times.</p>
+                        <div class="service-tags"><span>Python</span><span>spaCy</span><span>Flask</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EXPERIENCE ==================== -->
+        <section class="section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Experience</span>
+                    <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item" id="exp-onepixel">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Nov 2025 — Present · Full-Time</div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3>Full-Stack Web Developer</h3>
+                                <span class="exp-type exp-current">Current</span>
+                            </div>
+                            <span class="company">OnePixel Soft Pvt. Ltd. — Jaipur, India</span>
+                            <ul>
+                                <li>Architecting and delivering full-stack web applications for diverse client verticals
+                                    using <strong>Laravel, PHP &amp; React.js</strong>.</li>
+                                <li>Leading development of custom e-commerce solutions on <strong>Shopify &amp;
+                                        WordPress</strong>, from requirement gathering to deployment.</li>
+                                <li>Designing scalable <strong>REST APIs</strong> with clean documentation, enabling
+                                    3rd-party integrations and mobile clients.</li>
+                                <li>Implementing <strong>payment gateway integrations</strong> (Razorpay, Stripe) and
+                                    WhatsApp API workflows for client automation.</li>
+                                <li>Coordinating with cross-functional teams on code reviews, sprint planning, and
+                                    quality assurance.</li>
+                            </ul>
+                            <div class="exp-tags">
+                                <span>Laravel</span><span>PHP</span><span>React.js</span><span>Shopify</span><span>WordPress</span><span>MySQL</span><span>REST
+                                    APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" id="exp-seldom">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Aug 2024 — Dec 2024 · Internship</div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3>Web Development Intern</h3>
+                                <span class="exp-type">Internship</span>
+                            </div>
+                            <span class="company">Seldom India Technologies</span>
+                            <ul>
+                                <li>Built responsive SPAs with <strong>React.js</strong>, consuming backend APIs with
+                                    clean state management.</li>
+                                <li>Improved application performance through <strong>code splitting and lazy
+                                        loading</strong>, reducing bundle size.</li>
+                                <li>Collaborated on UI/UX improvements and participated in weekly design reviews.</li>
+                            </ul>
+                            <div class="exp-tags">
+                                <span>React.js</span><span>JavaScript</span><span>REST APIs</span><span>CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item" id="exp-megaflow">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">June 2024 — July 2024 · Training</div>
+                        <div class="timeline-content glass">
+                            <div class="timeline-header">
+                                <h3>Web Designing Trainee</h3>
+                                <span class="exp-type">Training</span>
+                            </div>
+                            <span class="company">Mega Flow</span>
+                            <ul>
+                                <li>Designed responsive UI layouts using <strong>HTML5, CSS3, JavaScript &amp;
+                                        Bootstrap</strong>.</li>
+                                <li>Learned modern design principles, responsive layout techniques, and cross-browser
+                                    compatibility.</li>
+                            </ul>
+                            <div class="exp-tags">
+                                <span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+        <section class="section section-alt" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Portfolio</span>
+                    <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+                </div>
+                <!-- Filter Tabs -->
+                <div class="proj-filters" id="projFilters">
+                    <button class="pf-btn active" data-filter="all">All (16)</button>
+                    <button class="pf-btn" data-filter="laravel">Laravel (3)</button>
+                    <button class="pf-btn" data-filter="react">React (2)</button>
+                    <button class="pf-btn" data-filter="shopify">Shopify (3)</button>
+                    <button class="pf-btn" data-filter="codeigniter">CodeIgniter (4)</button>
+                    <button class="pf-btn" data-filter="wordpress">WordPress (3)</button>
+                    <button class="pf-btn" data-filter="php">Core PHP (1)</button>
+                </div>
+
+                <div class="projects-grid" id="projectsGrid">
+
+                    <!-- LARAVEL 1 -->
+                    <div class="project-card card" data-tech="laravel" id="project-laravel-1">
+                        <div class="proj-thumb proj-thumb-laravel">
+                            <i data-lucide="layers"></i><span>Laravel</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Social Media Manager</h3>
+                                <span class="project-badge">Laravel</span>
+                            </div>
+                            <p>A full-featured SaaS platform for agencies with automated scheduling, client approval
+                                workflows, and real-time analytics dashboard.</p>
+                            <div class="project-tags">
+                                <span>Laravel</span><span>React.js</span><span>MySQL</span><span>REST API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LARAVEL 2 -->
+                    <div class="project-card card" data-tech="laravel" id="project-laravel-2">
+                        <div class="proj-thumb proj-thumb-laravel">
+                            <i data-lucide="shopping-cart"></i><span>Laravel</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>E-Commerce Platform</h3>
+                                <span class="project-badge">Laravel</span>
+                            </div>
+                            <p>High-performance e-commerce platform with inventory management, payment gateway
+                                integration, and custom admin dashboard with real-time analytics.</p>
+                            <div class="project-tags">
+                                <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Stripe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- LARAVEL 3 -->
+                    <div class="project-card card" data-tech="laravel" id="project-laravel-3">
+                        <div class="proj-thumb proj-thumb-laravel">
+                            <i data-lucide="users"></i><span>Laravel</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>HRM System</h3>
+                                <span class="project-badge">Laravel</span>
+                            </div>
+                            <p>Complete HR management system with employee records, leave management, payroll
+                                processing, and role-based access control for enterprise use.</p>
+                            <div class="project-tags">
+                                <span>Laravel</span><span>MySQL</span><span>Bootstrap</span><span>REST API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- REACT 1 -->
+                    <div class="project-card card" data-tech="react" id="project-react-1">
+                        <div class="proj-thumb proj-thumb-react">
+                            <i data-lucide="message-circle"></i><span>React</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Task Chat Application</h3>
+                                <span class="project-badge">React</span>
+                            </div>
+                            <p>Real-time collaborative workspace combining instant messaging with task management. Team
+                                channels, priority tracking, and push notifications.</p>
+                            <div class="project-tags">
+                                <span>React.js</span><span>Node.js</span><span>Socket.io</span><span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- REACT 2 -->
+                    <div class="project-card card" data-tech="react" id="project-react-2">
+                        <div class="proj-thumb proj-thumb-react">
+                            <i data-lucide="bar-chart-2"></i><span>React</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Admin Analytics Dashboard</h3>
+                                <span class="project-badge">React</span>
+                            </div>
+                            <p>Feature-rich admin panel with live data charts, user management, exportable reports, and
+                                a responsive dark-mode UI built with React and REST APIs.</p>
+                            <div class="project-tags"><span>React.js</span><span>Chart.js</span><span>REST
+                                    APIs</span><span>Tailwind</span></div>
+                        </div>
+                    </div>
+
+                    <!-- SHOPIFY 1 -->
+                    <div class="project-card card" data-tech="shopify" id="project-shopify-1">
+                        <div class="proj-thumb proj-thumb-shopify">
+                            <i data-lucide="shopping-bag"></i><span>Shopify</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Fashion Apparel Store</h3>
+                                <span class="project-badge">Shopify</span>
+                            </div>
+                            <p>Custom Shopify theme for an apparel brand with size-guide modals, product filtering,
+                                wishlist, and Razorpay payment integration for Indian market.</p>
+                            <div class="project-tags">
+                                <span>Shopify</span><span>Liquid</span><span>JavaScript</span><span>Razorpay</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SHOPIFY 2 -->
+                    <div class="project-card card" data-tech="shopify" id="project-shopify-2">
+                        <div class="proj-thumb proj-thumb-shopify">
+                            <i data-lucide="cpu"></i><span>Shopify</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Electronics Store</h3>
+                                <span class="project-badge">Shopify</span>
+                            </div>
+                            <p>Electronics e-commerce store with custom theme, compare feature, spec-sheet pages, bulk
+                                discount rules, and automated inventory sync with supplier API.</p>
+                            <div class="project-tags">
+                                <span>Shopify</span><span>Liquid</span><span>Metafields</span><span>REST API</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SHOPIFY 3 -->
+                    <div class="project-card card" data-tech="shopify" id="project-shopify-3">
+                        <div class="proj-thumb proj-thumb-shopify">
+                            <i data-lucide="store"></i><span>Shopify</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Multi-Vendor Marketplace</h3>
+                                <span class="project-badge">Shopify</span>
+                            </div>
+                            <p>Multi-vendor marketplace built on Shopify with custom vendor portal, commission tracking,
+                                and automated payout workflows using Shopify Functions.</p>
+                            <div class="project-tags">
+                                <span>Shopify</span><span>Liquid</span><span>GraphQL</span><span>Webhooks</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CODEIGNITER 1 -->
+                    <div class="project-card card" data-tech="codeigniter" id="project-ci-1">
+                        <div class="proj-thumb proj-thumb-ci">
+                            <i data-lucide="heart-pulse"></i><span>CodeIgniter</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Hospital Management System</h3>
+                                <span class="project-badge">CodeIgniter</span>
+                            </div>
+                            <p>Comprehensive HMS with patient records, appointment scheduling, billing, lab reports, and
+                                doctor-patient dashboard built with CodeIgniter 4 and MySQL.</p>
+                            <div class="project-tags"><span>CodeIgniter
+                                    4</span><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+                        </div>
+                    </div>
+
+                    <!-- CODEIGNITER 2 -->
+                    <div class="project-card card" data-tech="codeigniter" id="project-ci-2">
+                        <div class="proj-thumb proj-thumb-ci">
+                            <i data-lucide="briefcase"></i><span>CodeIgniter</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Employee Payroll System</h3>
+                                <span class="project-badge">CodeIgniter</span>
+                            </div>
+                            <p>Attendance tracking and payroll management system with biometric integration, leave
+                                calculation, salary slip generation, and export to Excel/PDF.</p>
+                            <div class="project-tags">
+                                <span>CodeIgniter</span><span>PHP</span><span>MySQL</span><span>FPDF</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CODEIGNITER 3 -->
+                    <div class="project-card card" data-tech="codeigniter" id="project-ci-3">
+                        <div class="proj-thumb proj-thumb-ci">
+                            <i data-lucide="package"></i><span>CodeIgniter</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Inventory Management System</h3>
+                                <span class="project-badge">CodeIgniter</span>
+                            </div>
+                            <p>Stock tracking system with low-stock alerts, purchase order management, barcode scanning
+                                support, and detailed reporting for warehouse operations.</p>
+                            <div class="project-tags">
+                                <span>CodeIgniter</span><span>PHP</span><span>MySQL</span><span>jQuery</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CODEIGNITER 4 -->
+                    <div class="project-card card" data-tech="codeigniter" id="project-ci-4">
+                        <div class="proj-thumb proj-thumb-ci">
+                            <i data-lucide="clipboard-list"></i><span>CodeIgniter</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Online Exam Portal</h3>
+                                <span class="project-badge">CodeIgniter</span>
+                            </div>
+                            <p>MCQ-based online examination platform with timed tests, auto-grading, result analytics,
+                                and a question bank management system for institutes.</p>
+                            <div class="project-tags">
+                                <span>CodeIgniter</span><span>PHP</span><span>MySQL</span><span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WORDPRESS 1 -->
+                    <div class="project-card card" data-tech="wordpress" id="project-wp-1">
+                        <div class="proj-thumb proj-thumb-wp">
+                            <i data-lucide="building-2"></i><span>WordPress</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Corporate Business Website</h3>
+                                <span class="project-badge">WordPress</span>
+                            </div>
+                            <p>Professional corporate site with custom WordPress theme, animated sections, contact form,
+                                portfolio gallery, and multilingual support via WPML.</p>
+                            <div class="project-tags">
+                                <span>WordPress</span><span>PHP</span><span>CSS3</span><span>ACF</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WORDPRESS 2 -->
+                    <div class="project-card card" data-tech="wordpress" id="project-wp-2">
+                        <div class="proj-thumb proj-thumb-wp">
+                            <i data-lucide="newspaper"></i><span>WordPress</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>News & Blog Portal</h3>
+                                <span class="project-badge">WordPress</span>
+                            </div>
+                            <p>High-traffic news portal with custom post types, category mega-menu, ad slot management,
+                                AMP support, and optimized for Core Web Vitals.</p>
+                            <div class="project-tags"><span>WordPress</span><span>PHP</span><span>MySQL</span><span>WP
+                                    REST API</span></div>
+                        </div>
+                    </div>
+
+                    <!-- WORDPRESS 3 -->
+                    <div class="project-card card" data-tech="wordpress" id="project-wp-3">
+                        <div class="proj-thumb proj-thumb-wp">
+                            <i data-lucide="home"></i><span>WordPress</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>Real Estate Listing Website</h3>
+                                <span class="project-badge">WordPress</span>
+                            </div>
+                            <p>Property listing platform with advanced search filters, Google Maps integration, agent
+                                profiles, mortgage calculator, and WooCommerce for featured listings.</p>
+                            <div class="project-tags"><span>WordPress</span><span>WooCommerce</span><span>Google Maps
+                                    API</span><span>PHP</span></div>
+                        </div>
+                    </div>
+
+                    <!-- CORE PHP -->
+                    <div class="project-card card" data-tech="php" id="project-php-1">
+                        <div class="proj-thumb proj-thumb-php">
+                            <i data-lucide="graduation-cap"></i><span>Core PHP</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-header">
+                                <h3>School Management System</h3>
+                                <span class="project-badge">Core PHP</span>
+                            </div>
+                            <p>Complete school ERP in Core PHP with student enrollment, timetable management, fee
+                                collection, parent portal, and academic result tracking without any framework.</p>
+                            <div class="project-tags">
+                                <span>PHP</span><span>MySQL</span><span>HTML5</span><span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+        </section>
+
+        <!-- ==================== SKILLS ==================== -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Expertise</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                </div>
+                <div class="skills-wrapper">
+                    <div class="skills-category glass" id="skill-frontend">
+                        <div class="skills-cat-header">
+                            <i data-lucide="palette"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">React.js</div>
+                            <div class="skill-pill">JavaScript (ES6+)</div>
+                            <div class="skill-pill">Tailwind CSS</div>
+                            <div class="skill-pill">HTML5 / CSS3</div>
+                            <div class="skill-pill">Bootstrap</div>
+                            <div class="skill-pill">Responsive Design</div>
+                            <div class="skill-pill">GSAP</div>
+                        </div>
+                    </div>
+                    <div class="skills-category glass" id="skill-backend">
+                        <div class="skills-cat-header">
+                            <i data-lucide="server"></i>
+                            <h3>Backend</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">Laravel</div>
+                            <div class="skill-pill">PHP</div>
+                            <div class="skill-pill">Node.js</div>
+                            <div class="skill-pill">CodeIgniter</div>
+                            <div class="skill-pill">REST APIs</div>
+                            <div class="skill-pill">MySQL</div>
+                            <div class="skill-pill">MongoDB</div>
+                        </div>
+                    </div>
+                    <div class="skills-category glass" id="skill-cms">
+                        <div class="skills-cat-header">
+                            <i data-lucide="shopping-bag"></i>
+                            <h3>CMS &amp; E-Commerce</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">Shopify</div>
+                            <div class="skill-pill">WordPress</div>
+                            <div class="skill-pill">WooCommerce</div>
+                            <div class="skill-pill">Custom Themes</div>
+                            <div class="skill-pill">Plugin Dev</div>
+                        </div>
+                    </div>
+                    <div class="skills-category glass" id="skill-langs">
+                        <div class="skills-cat-header">
+                            <i data-lucide="code-2"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">PHP</div>
+                            <div class="skill-pill">JavaScript</div>
+                            <div class="skill-pill">Python</div>
+                            <div class="skill-pill">Java</div>
+                            <div class="skill-pill">C++</div>
+                            <div class="skill-pill">SQL</div>
+                        </div>
+                    </div>
+                    <div class="skills-category glass" id="skill-tools">
+                        <div class="skills-cat-header">
+                            <i data-lucide="wrench"></i>
+                            <h3>Tools &amp; DevOps</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">Git &amp; GitHub</div>
+                            <div class="skill-pill">Docker</div>
+                            <div class="skill-pill">Postman</div>
+                            <div class="skill-pill">VS Code</div>
+                            <div class="skill-pill">Linux</div>
+                            <div class="skill-pill">Vercel</div>
+                        </div>
+                    </div>
+                    <div class="skills-category glass" id="skill-concepts">
+                        <div class="skills-cat-header">
+                            <i data-lucide="brain"></i>
+                            <h3>Core Concepts</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-pill">DSA</div>
+                            <div class="skill-pill">OOP / SOLID</div>
+                            <div class="skill-pill">REST APIs</div>
+                            <div class="skill-pill">MVC Pattern</div>
+                            <div class="skill-pill">Machine Learning</div>
+                            <div class="skill-pill">Agile / Scrum</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EDUCATION ==================== -->
+        <section class="section section-alt" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-badge">Background</span>
+                    <h2 class="section-title">Education &amp; <span class="gradient-text">Achievements</span></h2>
+                </div>
+                <div class="edu-achieve-grid">
+                    <div class="edu-card glass" id="edu-btech">
+                        <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+                        <h3>B.Tech in Computer Science</h3>
+                        <p class="institute">Bikaner Technical University | UCET</p>
+                        <p class="period">2020 — 2024</p>
+                        <div class="cgpa-badge">CGPA: 8.0 / 10</div>
+                        <p class="edu-detail">Relevant Coursework: Web Development, DBMS, Software Engineering, OOP,
+                            Data Structures &amp; Algorithms, Computer Networks.</p>
+                    </div>
+                    <div class="achievements-block">
+                        <div class="achievement-card glass" id="achieve-sih">
+                            <div class="achieve-icon"><i data-lucide="trophy"></i></div>
+                            <div>
+                                <h4>Smart India Hackathon 2023 — National Finalist</h4>
+                                <p>Selected among top teams nationwide. Built an innovative civic-tech solution
+                                    addressing a live government problem statement under 36-hour sprint constraints.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card glass" id="achieve-leetcode">
+                            <div class="achieve-icon"><i data-lucide="code-2"></i></div>
+                            <div>
+                                <h4>200+ LeetCode Problems Solved</h4>
+                                <p>Consistently practicing DSA — arrays, linked lists, trees, graphs, and dynamic
+                                    programming — with a focus on optimal time &amp; space complexity.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card glass" id="achieve-ai">
+                            <div class="achieve-icon"><i data-lucide="zap"></i></div>
+                            <div>
+                                <h4>AI Chatbot — 40% Faster Response Time</h4>
+                                <p>Designed and deployed an NLP-powered support agent that reduced average customer
+                                    response time by ~40% using intent classification and context tracking.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card glass" id="achieve-fullstack">
+                            <div class="achieve-icon"><i data-lucide="layers"></i></div>
+                            <div>
+                                <h4>5+ Production Applications Shipped</h4>
+                                <p>Delivered full-stack applications used by real businesses — from multi-client social
+                                    media managers to e-commerce platforms with thousands of SKUs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-left">
+                        <span class="section-badge">Contact</span>
+                        <h2 class="section-title">Let's Build Something <span class="gradient-text">Together</span></h2>
+                        <p class="contact-desc">Have a project in mind, looking to hire, or just want to connect? My
+                            inbox is always open. I typically respond within 24 hours.</p>
+                        <div class="contact-details">
+                            <a href="mailto:ajaysaini2472000@gmail.com" class="contact-method" id="contact-email-link">
+                                <div class="contact-icon glass"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <strong>Email</strong>
+                                    <span>ajaysaini2472000@gmail.com</span>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/918442030903" target="_blank" class="contact-method whatsapp-method"
+                                id="contact-whatsapp-link">
+                                <div class="contact-icon glass whatsapp-icon"><i data-lucide="message-square"></i></div>
+                                <div>
+                                    <strong>WhatsApp / Phone</strong>
+                                    <span>+91 8442030903</span>
+                                </div>
+                            </a>
+                            <div class="contact-method" id="contact-location">
+                                <div class="contact-icon glass"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <strong>Location</strong>
+                                    <span>Jaipur, Rajasthan, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-right glass">
+                        <h3>Send an Inquiry</h3>
+                        <p>Direct message to my WhatsApp</p>
+                        <form id="whatsappForm" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="wa-name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="wa-subject" placeholder="Project Subject" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="wa-message" rows="4" placeholder="How can I help you?"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary whatsapp-submit">
+                                <i data-lucide="send"></i> Send to WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col footer-brand">
+                <a href="#" class="logo">AS<span>.</span></a>
+                <p>Full-Stack Web Developer<br>based in Jaipur, India.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/ajaysaini253" target="_blank" title="GitHub">
+                        <i data-lucide="github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/ajaysaini253" target="_blank" title="LinkedIn">
+                        <i data-lucide="linkedin"></i>
+                    </a>
+                    <a href="mailto:ajaysaini2472000@gmail.com" title="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <a href="#services">Laravel Development</a>
+                <a href="#services">React.js Development</a>
+                <a href="#services">Shopify Stores</a>
+                <a href="#services">WordPress Sites</a>
+                <a href="#services">REST API Design</a>
+                <a href="#services">CodeIgniter Apps</a>
+            </div>
+            <div class="footer-col" id="footer-contact-col">
+                <h4>Contact</h4>
+                <a href="mailto:ajaysaini2472000@gmail.com">ajaysaini2472000@gmail.com</a>
+                <a href="https://wa.me/918442030903" target="_blank"><i data-lucide="message-square"
+                        style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px; color: #25D366;"></i>+91
+                    8442030903</a>
+                <span>Jaipur, Rajasthan, India</span>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Ajay Saini. All rights reserved.</p>
+            <p>Designed &amp; built with ❤️ by Ajay Saini</p>
+        </div>
+    </footer>
+
+    <a href="#home" class="scroll-top" id="scrollTop" title="Back to top">
+        <i data-lucide="arrow-up"></i>
+    </a>
+
+    <script type="module" src="script.js"></script>
+
+</html>

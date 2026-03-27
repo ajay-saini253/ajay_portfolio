@@ -1,0 +1,30 @@
+{
+    "name": "ajay_portfolio",
+    "version": "1.0.0",
+    "description": "Portfolio of Ajay Saini — Full-Stack Web Developer",
+    "main": "index.html",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "keywords": [
+        "portfolio",
+        "full-stack",
+        "developer",
+        "react",
+        "laravel",
+        "php",
+        "shopify"
+    ],
+    "author": "Ajay Saini",
+    "license": "MIT",
+    "dependencies": {
+        "gsap": "^3.12.2",
+        "lucide": "^0.469.0"
+    },
+    "devDependencies": {
+        "serve": "^14.2.3",
+        "vite": "^8.0.3"
+    }
+}
